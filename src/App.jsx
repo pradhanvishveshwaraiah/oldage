@@ -26,7 +26,7 @@ function App() {
   function handleSubmit(event) {
     event.preventDefault();
     const popup = window.open(
-      '/coming-soon.html',
+      `${import.meta.env.BASE_URL}coming-soon.html`,
       'portal-development',
       'popup,width=520,height=420,resizable=yes,scrollbars=no',
     );
